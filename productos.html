@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <h1>MAFS MODA AND STYLO</h1>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <div class="icono-carrito"
+  onclick="toggleCarrito()">
+
+    🛒
+
+    <span id="contador-carrito">
+      0
+    </span>
+
+  </div>
+
+</header>
+
+<section class="productos">
+
+  <div class="producto">
+    <img src="img/blazer.jpg" alt="BLAZER">
+    <h3>Blazer Rosa</h3>
+    <p>$599 MXN</p>
+    <select>
+    <option>Talla S</option>
+    <option>Talla M</option>
+    <option>Talla L</option>
+    <option>Talla XL</option>
+  </select>
+
+      <button onclick="agregarProducto(
+this,
+'Blazer Rosa',
+599,
+'img/blazer.jpg'
+)">
+Comprar
+</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/chal.jpg" alt="CHAL">
+    <h3>Capa Blanca Invierno</h3>
+    <p>$299 MXN</p>
+    <select>
+    <option>Talla S</option>
+    <option>Talla M</option>
+    <option>Talla L</option>
+    <option>Talla XL</option>
+  </select>
+    <button onclick="agregarProducto(
+this,
+'Capa Blanca Invierno',
+299,
+'img/chal.jpg'
+)">
+Comprar
+</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/sudadera.jpg" alt="sudadera">
+    <h3>Sudadera Rosa</h3>
+    <p>$799 MXN</p>
+    <select>
+    <option>Talla S</option>
+    <option>Talla M</option>
+    <option>Talla L</option>
+    <option>Talla XL</option>
+  </select>
+   <button onclick="agregarProducto(
+this,
+'Sudadera Rosa',
+799,
+'img/sudadera.jpg'
+)">
+Comprar
+</button>
+  </div>
+
+</section>
+<div class="overlay"
+onclick="toggleCarrito()">
+</div>
+<section class="carrito oculto">
+<div class="cerrar-carrito"
+onclick="toggleCarrito()">
+✖
+</div>
+    <h2>Carrito de compras</h2>
+
+    <div id="lista-carrito"></div>
+
+    <h3>
+      Total:
+      $<span id="total">0</span> MXN
+    </h3>
+    <button onclick="enviarWhatsApp()">
+Finalizar compra
+</button>
+
+</section>
+<script src="app.js"></script>
+</body>
+</html>
